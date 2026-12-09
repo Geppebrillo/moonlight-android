@@ -1,3 +1,4 @@
+
 name: Build Moonlight APK
 
 on:
@@ -40,7 +41,7 @@ jobs:
           ./gradlew :app:assembleNonRootDebug
 
       - name: Upload APK
-        uses: actions/upload-artifact@v4                                                                                                                                                                                                                                                                        name: Moonlight-HONOR-Fix                                                                                                                                          path: app/build/outputs/apk/nonRoot/debug/*.apk                                                                                                          EOF
+        uses: actions/upload-artifact@v4
         with:
-          name: Moonlight-APK
+          name: Moonlight-HONOR-Fix
           path: app/build/outputs/apk/nonRoot/debug/*.apk
